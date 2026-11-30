@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/3flYJUPdKYBKgSDnr">
+  <a href="https://share.google/LWB1d0yxamhomsUF5">
     <img src="https://img.shields.io/badge/DESCARGAR-9C27B0?style=for_the_badge&logo=github&labelColor=1A1A1A&color=9C27B0" alt="Descargar" />
   </a>
 </div>
@@ -277,7 +277,7 @@ Sí, este es un proyecto centrado en la comunidad y no tiene costes ocultos ni s
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/3flYJUPdKYBKgSDnr">
+  <a href="https://share.google/LWB1d0yxamhomsUF5">
     <img src="https://img.shields.io/badge/TRY_NOW-9C27B0?style=for_the_badge&logo=github&labelColor=1A1A1A&color=9C27B0" alt="Descargar" />
   </a>
 </div>
